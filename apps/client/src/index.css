@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-paper-100: "Paperozi-100", sans-serif;
+  --font-paper-200: "Paperozi-200", sans-serif;
+  --font-paper-300: "Paperozi-300", sans-serif;
+  --font-paper-400: "Paperozi-400", sans-serif;
+  --font-paper-500: "Paperozi-500", sans-serif;
+  --font-paper-600: "Paperozi-600", sans-serif;
+  --font-paper-700: "Paperozi-700", sans-serif;
+  --font-paper-800: "Paperozi-800", sans-serif;
+  --font-paper-900: "Paperozi-900", sans-serif;
+
+  --animate-fade-out: fade-out 3s ease-in-out forwards;
+}
+
+@font-face {
+  font-family: "Paperozi-100";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-1Thin.woff2")
+    format("woff2");
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-200";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-2ExtraLight.woff2")
+    format("woff2");
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-300";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-3Light.woff2")
+    format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-400";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-500";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-5Medium.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-600";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2")
+    format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-700";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-800";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2")
+    format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Paperozi-900";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2")
+    format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+
+@keyframes fade-out {
+  0% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.body {
+  @apply font-paper-400;
+}
+
+.homeCard {
+  @apply overflow-hidden relative cursor-pointer p-5 shadow-md rounded-md h-[50vh] bg-center bg-cover bg-black transition-all duration-300 ease-in-out font-paper-700 text-3xl text-white flex items-end justify-end;
+}
