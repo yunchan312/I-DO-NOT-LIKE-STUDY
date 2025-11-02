@@ -21,23 +21,16 @@ toeic_word/
 yarn install
 ```
 
-### 이미지 파일 복사
-
-기존 `src/assets/` 폴더의 이미지 파일들을 `apps/client/src/assets/`로 복사해야 합니다:
-
-```bash
-cp -r src/assets apps/client/src/
-cp -r public apps/client/
-```
-
 ### 개발 서버 실행
 
 모든 앱을 동시에 실행:
+
 ```bash
 yarn dev
 ```
 
 개별 앱 실행:
+
 ```bash
 # 클라이언트만
 yarn workspace client dev
@@ -61,14 +54,17 @@ yarn lint
 ## 기술 스택
 
 ### Client
+
 - React 19
 - TypeScript
 - Vite
 - Tailwind CSS
 - React Router
 - React Hook Form
+- daisy UI
 
 ### Server
+
 - Express
 - TypeScript
 - tsx (개발용)
